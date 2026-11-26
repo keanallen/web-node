@@ -1,0 +1,6 @@
+*
+!package.json
+!package-lock.json
+!app.js
+!views/
+!views/index.html
